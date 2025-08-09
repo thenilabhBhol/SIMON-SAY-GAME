@@ -1,0 +1,41 @@
+*{
+    text-align: center;
+}
+.container{
+    display:flex; 
+    flex-direction: column;
+   
+}
+.box{
+    height:200px;
+    width:200px;
+    border-radius:20px;
+    border: 8px solid black;
+    margin: 2.5rem;
+}
+.lineone{
+    display: flex;
+    justify-content: center;
+}
+.linetwo{
+    display: flex;
+    justify-content: center;
+}
+.red{
+    background-color: red;
+}
+.yellow{
+    background-color: yellow;
+}
+.green{
+    background-color: green;
+}
+.blue{
+    background-color: blue;
+}
+.white{
+    background-color: white;
+}
+.purple{
+    background-color:purple;
+}
